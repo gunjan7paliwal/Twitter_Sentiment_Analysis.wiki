@@ -9,4 +9,5 @@ Welcome to the Twitter_Sentiment_Analysis wiki!
 7. from textblob import TextBlob
 8. import os
 9. import re, collections1. 
+10. python -m pip install --user numpy scipy matplotlib ipython jupyter pandas sympy nose
 ## All can be installed using "pip install Library_name".
